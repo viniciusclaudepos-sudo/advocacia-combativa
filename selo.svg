@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Selo Advocacia Combativa">
+<defs><path id="c" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+<circle cx="100" cy="100" r="96" fill="#6B1E2E"/>
+<circle cx="100" cy="100" r="90" fill="none" stroke="#C9A96A" stroke-width="2"/>
+<circle cx="100" cy="100" r="56" fill="none" stroke="#C9A96A" stroke-width="1.2"/>
+<text font-family="Cormorant Garamond, Georgia, serif" font-size="15" letter-spacing="3.2" fill="#E9D9B4">
+<textPath href="#c" startOffset="2%">ADVOCACIA · COMBATIVA · ESTUDO · MÉTODO · PARES ·</textPath></text>
+<text x="100" y="117" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="54" font-style="italic" fill="#F5EFE3">AC</text>
+<text x="100" y="140" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="11" letter-spacing="3" fill="#C9A96A">MMXXVI</text>
+</svg>
