@@ -54,6 +54,15 @@ th{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--vinho);bo
 footer{padding:40px 0 60px;font-size:.85rem;color:var(--cinza)}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:34px}@media(max-width:760px){.duas{grid-template-columns:1fr}body{font-size:18px}}
 h1,h2,h3,.preco,.cad b,.cinco li:before,.manifesto p,blockquote{font-variant-numeric:lining-nums}
+.retrato{display:grid;grid-template-columns:300px 1fr;gap:38px;align-items:start}
+.retrato img{width:100%;height:auto;display:block;border:1px solid var(--linha)}
+.retrato.pequeno{grid-template-columns:200px 1fr;gap:28px}
+@media(max-width:760px){.retrato,.retrato.pequeno{grid-template-columns:1fr}.retrato img{max-width:320px}}
+.aforismos{list-style:none;padding:0;margin:0;columns:2 340px;column-gap:44px}
+.aforismos li{break-inside:avoid;font-family:'Cormorant Garamond',serif;font-size:1.38rem;line-height:1.45;color:var(--tinta);padding:0 0 18px 26px;position:relative}
+.aforismos li:before{content:'§';position:absolute;left:0;color:var(--ouro)}
+.aforismos h3{font-size:1rem;font-variant:small-caps;letter-spacing:.12em;color:var(--ouro);font-family:'Source Serif 4',serif;font-weight:600;margin:0 0 6px}
+.palco td:first-child{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--vinho)}
 iframe.form{width:100%;min-height:1500px;border:1px solid var(--linha);background:#fff}
 </style></head><body>
 <header class="topo"><div class="wrap"><img src="selo.svg" alt=""><span>Advocacia Combativa</span></div></header>
@@ -76,8 +85,9 @@ iframe.form{width:100%;min-height:1500px;border:1px solid var(--linha);backgroun
 <h3>Por que o aposentado virou suspeito – e o que o advogado faz com isso</h3>
 <p>Noventa minutos, aberta e gratuita: a suspeição em massa contra o aposentado e o advogado do consumidor, Goffman e o estigma, e o que muda na triagem, na peça e na audiência. Replay até 20/12.</p>
 <h2 style="margin-top:40px">Quem fala</h2><div class="fio"></div>
+<div class="retrato pequeno"><div><img src="vinicius.jpg" width="960" height="1200" alt="Retrato do Professor Mestre Vinicius Santana Melo, sentado à mesa com as mãos unidas, diante de uma estante de livros" loading="lazy"></div><div>
 <p><b>Professor Mestre Vinicius Santana Melo</b>, doutorando em Direito Público no PPGDireito da Unisinos, Mestre <i>Summa Cum Laude</i> em Direito Público pelo mesmo programa (bolsa integral PROEX/Capes nas duas etapas), pós-graduado em Direito Constitucional, Direito Administrativo e Segurança Pública. Advoga exclusivamente em fraude bancária, em todos os estados. Os encontros trazem a pesquisa de doutorado sobre a suspeição contra o aposentado lesado e quem o defende.</p>
-<p class="nota">A pesquisa de doutorado é realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – Brasil (CAPES) – Código de Financiamento 001.</p>
+<p class="nota">A pesquisa de doutorado é realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – Brasil (CAPES) – Código de Financiamento 001.</p></div></div>
 </div></section>
 
 <section id="inscricao"><div class="wrap estreito">

@@ -54,6 +54,15 @@ th{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--vinho);bo
 footer{padding:40px 0 60px;font-size:.85rem;color:var(--cinza)}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:34px}@media(max-width:760px){.duas{grid-template-columns:1fr}body{font-size:18px}}
 h1,h2,h3,.preco,.cad b,.cinco li:before,.manifesto p,blockquote{font-variant-numeric:lining-nums}
+.retrato{display:grid;grid-template-columns:300px 1fr;gap:38px;align-items:start}
+.retrato img{width:100%;height:auto;display:block;border:1px solid var(--linha)}
+.retrato.pequeno{grid-template-columns:200px 1fr;gap:28px}
+@media(max-width:760px){.retrato,.retrato.pequeno{grid-template-columns:1fr}.retrato img{max-width:320px}}
+.aforismos{list-style:none;padding:0;margin:0;columns:2 340px;column-gap:44px}
+.aforismos li{break-inside:avoid;font-family:'Cormorant Garamond',serif;font-size:1.38rem;line-height:1.45;color:var(--tinta);padding:0 0 18px 26px;position:relative}
+.aforismos li:before{content:'§';position:absolute;left:0;color:var(--ouro)}
+.aforismos h3{font-size:1rem;font-variant:small-caps;letter-spacing:.12em;color:var(--ouro);font-family:'Source Serif 4',serif;font-weight:600;margin:0 0 6px}
+.palco td:first-child{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--vinho)}
 iframe.form{width:100%;min-height:1500px;border:1px solid var(--linha);background:#fff}
 </style></head><body>
 <header class="topo"><div class="wrap"><img src="selo.svg" alt=""><span>Advocacia Combativa</span></div></header>
@@ -104,7 +113,7 @@ iframe.form{width:100%;min-height:1500px;border:1px solid var(--linha);backgroun
 <div class="grade">
 <div class="cartao"><h3>1ª segunda · Seminário de tese</h3><p>O tema do mês, do problema ao pedido. Abre com a <i>Lente da pesquisa</i>: um conceito da pesquisa em curso aplicado ao caso.</p></div>
 <div class="cartao"><h3>2ª segunda · Jurisprudência em debate</h3><p>Três a cinco julgados conferidos, lidos a favor e contra. O que muda na sua peça.</p></div>
-<div class="cartao"><h3>3ª segunda · Mesa de casos</h3><p>Casos dos membros, anonimizados, discutidos em grupo. Não se grava: o sigilo vem antes.</p></div>
+<div class="cartao"><h3>3ª segunda · Vistos por nós + Mesa de casos</h3><p>Abre com <i>Vistos por nós</i>: o juiz visto pelo advogado do consumidor, sem nome de magistrado, vara ou processo. Depois, casos dos membros, anonimizados. Não se grava: o sigilo vem antes.</p></div>
 <div class="cartao"><h3>4ª segunda · Clube de leitura</h3><p>A obra do mês: a ideia, a crítica e o que ela faz na sua audiência.</p></div>
 </div>
 <p class="nota centro" style="margin-top:20px">Na 5ª segunda, quando há, uma Oficina Combativa prática ou um convidado.</p>
@@ -118,8 +127,8 @@ iframe.form{width:100%;min-height:1500px;border:1px solid var(--linha);backgroun
 
 <section><div class="wrap duas">
 <div><h2>O Clube de leitura</h2><div class="fio"></div>
-<p>Uma obra por mês, em quatro semanas: ficha, perguntas-guia, dupla de leitura e encontro. No segundo semestre, os membros votam. Nenhum PDF pirata: a ficha diz onde a obra se consegue, aberta, gratuita ou à venda.</p>
-<table><tr><td><b>jan</b></td><td>Erving Goffman, <i>Estigma</i></td></tr><tr><td><b>fev</b></td><td>Luis Alberto Warat, “Saber crítico e senso comum teórico dos juristas” (1982)</td></tr><tr><td><b>mar</b></td><td>Marques, Lima e Bertoncello, <i>Prevenção e tratamento do superendividamento</i> (2010)</td></tr><tr><td><b>abr</b></td><td>Leal, “O direito é sempre relevante? Heurística de ancoragem e fixação de valores indenizatórios” (2016)</td></tr><tr><td><b>mai</b></td><td>Eni Orlandi, <i>Análise de discurso</i></td></tr><tr><td><b>jun</b></td><td>Litigância predatória e firma reconhecida: Carvalho (2026) e Tunala (2025)</td></tr></table></div>
+<p>Uma obra por mês, em quatro semanas: ficha, perguntas-guia, dupla de leitura e encontro. De agosto em diante, os membros votam. Nenhum PDF pirata: a ficha diz onde a obra se consegue, aberta, gratuita ou à venda.</p>
+<table><tr><td><b>jan</b></td><td>Piero Calamandrei, <i>Eles, os juízes, vistos por um advogado</i> (WMF Martins Fontes, 2015)</td></tr><tr><td><b>fev</b></td><td>Erving Goffman, <i>Estigma</i></td></tr><tr><td><b>mar</b></td><td>Luis Alberto Warat, “Saber crítico e senso comum teórico dos juristas” (1982)</td></tr><tr><td><b>abr</b></td><td>Marques, Lima e Bertoncello, <i>Prevenção e tratamento do superendividamento</i> (2010)</td></tr><tr><td><b>mai</b></td><td>Leal, “O direito é sempre relevante? Heurística de ancoragem e fixação de valores indenizatórios” (2016)</td></tr><tr><td><b>jun</b></td><td>Eni Orlandi, <i>Análise de discurso</i></td></tr><tr><td><b>jul</b></td><td>Litigância predatória e firma reconhecida: Carvalho (2026) e Tunala (2025)</td></tr></table></div>
 <div><h2>Os grupos de estudo</h2><div class="fio"></div>
 <p>Cinco trilhas quinzenais, de até 25 membros, conduzidas por membros com roteiro da casa. Cada grupo entrega uma síntese por semestre.</p>
 <table><tr><td><b>GE1</b></td><td>Consignado e cartão</td></tr><tr><td><b>GE2</b></td><td>Fraude digital e golpes</td></tr>
@@ -127,16 +136,48 @@ iframe.form{width:100%;min-height:1500px;border:1px solid var(--linha);backgroun
 <tr><td><b>GE5</b></td><td>Da sentença ao dinheiro</td></tr></table></div>
 </div></section>
 
-<section class="papel"><div class="wrap duas">
+<section id="aforismos"><div class="wrap">
+<div class="sobre centro">do advogado e do juiz</div>
+<h2 class="centro">Aforismos da Advocacia Combativa</h2><div class="centro"><div class="fio"></div></div>
+<p class="estreito nota centro" style="margin:0 auto 34px">Escritos pela casa em diálogo com Piero Calamandrei, que dedicou um livro a olhar os juízes com olhos de advogado. É a leitura de janeiro do Clube. O texto abaixo é nosso, não citação.</p>
+<ul class="aforismos">
+<li><h3>da dignidade</h3>A dignidade do advogado não está na beca. Está em não pedir o que não pode provar.</li>
+<li>O cliente que ninguém escuta é a razão do ofício, não o seu embaraço.</li>
+<li>Honorário nenhum compra a frase que o advogado não assinaria em voz alta diante do juiz.</li>
+<li><h3>do juiz</h3>O juiz não é adversário nem aliado. É a pessoa a quem devemos a verdade bem ordenada.</li>
+<li>Petição longa é desconfiança do leitor. Petição clara é respeito por quem decide.</li>
+<li>Não se escreve para vencer o juiz. Escreve-se para que ele possa decidir com segurança.</li>
+<li><h3>da cortesia combativa</h3>Cortesia não é recuo. A firmeza que convence chega sem levantar a voz.</li>
+<li>Combate-se a tese, nunca a pessoa: nem o colega do banco, nem o magistrado.</li>
+<li>Quem cita o que não conferiu entrega ao outro lado a melhor arma.</li>
+<li><h3>da suspeição</h3>Quando o aposentado é lido como suspeito, o advogado é lido como cúmplice. A resposta não é indignação: é prova.</li>
+<li>A suspeição em massa se desfaz caso a caso, com documento, método e paciência.</li>
+<li>Não pedimos ao juiz que confie em nós. Pedimos que olhe os autos.</li>
+</ul>
+</div></section>
+
+<section class="papel"><div class="wrap retrato">
+<div><img src="vinicius.jpg" width="960" height="1200" alt="Retrato do Professor Mestre Vinicius Santana Melo, sentado à mesa com as mãos unidas, diante de uma estante de livros" loading="lazy"></div>
 <div><h2>Quem conduz</h2><div class="fio"></div>
 <p><b>Professor Mestre Vinicius Santana Melo</b> é doutorando em Direito Público no PPGDireito da Unisinos e Mestre <i>Summa Cum Laude</i> em Direito Público pelo mesmo programa, nas duas etapas com bolsa integral PROEX/Capes. É pós-graduado em Direito Constitucional, em Direito Administrativo e em Segurança Pública, e advoga exclusivamente em fraude bancária, com atuação em todos os estados.</p>
+<p>Pesquisa linguagem, discurso de ódio e direitos fundamentais: coordena desde 2024 o grupo de pesquisa “Linguagem, Sociedade do Ódio e Direitos Fundamentais” e foi premiado como estudante pela Academia de Letras Jurídicas da Bahia (2018 e 2020), com artigo entre os selecionados de 2018 do Instituto Global Attitude.</p>
 <p>A tese em construção no doutorado estuda como o aposentado lesado, e quem o defende, passam a ser lidos com suspeição: a gramática da suspeição, o falso positivo massivo, a hipervulnerabilidade processual.</p>
 <p>A prática vem da banca que ele dirige, com 701 decisões favoráveis registradas e R$ 10,43 milhões em condenações (agregados, data-base 06/12/2026).</p>
 <p class="nota">Conceitos da pesquisa apresentados como pesquisa em andamento, não como conclusão publicada. Resultado passado não garante resultado futuro. A pesquisa de doutorado é realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – Brasil (CAPES) – Código de Financiamento 001.</p></div>
+</div></section>
+
+<section><div class="wrap estreito">
+<h2>Onde já falou</h2><div class="fio"></div>
+<p>Apresentações, exposições e eventos registrados no Currículo Lattes (atualizado em 15/12/2024).</p>
+<table class="palco"><tr><td>2024</td><td>Instituto Publius (XII Congresso de Direito Constitucional, UNICAP, Recife) · Unisinos (XXI Seminário Internacional Nanotecnologias, Sociedade e Meio Ambiente) · Unijuí (XII Seminário Internacional Direitos Humanos e Democracia) · Universidade Adventista de São Paulo (IV Encontro Nacional de Inovação e Ciência da Educação Adventista) · CAED-Jus (Congresso Internacional de Altos Estudos em Direito)</td></tr><tr><td>2023</td><td>Unisinos (seminário sobre manipulação da informação e qualidade democrática) · Liga Acadêmica de Estudos Jurídicos, Salvador · CAED-Jus (Congresso Interdisciplinar de Políticas Públicas) · VIII Simpósio Regional de Direito Público, Blumenau</td></tr><tr><td>2022</td><td>Liga Acadêmica de Estudos Jurídicos da Bahia · CAED-Jus (Congresso de Direitos Humanos e Fundamentais)</td></tr><tr><td>2017–2019</td><td>Faculdade Baiana de Direito, Salvador (exposições e organização de eventos) · Colégio Adventista da Bahia, Cachoeira · CAED-Jus · Seminário Qualidade na Gestão Pública, Salvador</td></tr></table>
+</div></section>
+
+<section class="papel"><div class="wrap duas">
 <div><h2>O que a comunidade não é</h2><div class="fio"></div>
 <ul class="nao"><li>Não é consultoria do seu processo nem correção de peça.</li><li>Não entrega modelos internos de escritório.</li>
-<li>Não é atendimento 24 horas pelo WhatsApp.</li><li>Não é fórmula de enriquecer nem curso de pós-graduação.</li>
-<li>Não tolera captação ou indicação de cliente, dado de cliente identificável, política partidária ou venda entre membros.</li></ul>
+<li>Não é atendimento 24 horas pelo WhatsApp.</li><li>Não é fórmula de enriquecer nem curso de pós-graduação.</li></ul></div>
+<div><h2>O que não se tolera</h2><div class="fio"></div>
+<ul class="nao"><li>Captação ou indicação de cliente.</li><li>Dado de cliente identificável.</li><li>Política partidária e venda entre membros.</li></ul>
 <p class="nota">Modelos, kits, mentorias e programas existem, mas são ofertas à parte, uma por mês, com preço de membro.</p></div>
 </div></section>
 
